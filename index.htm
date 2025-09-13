@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Proposal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+      background: linear-gradient(-45deg, #ffb6c1, #d8bfd8, #dda0dd, #ff69b4);
+      background-size: 400% 400%;
+      animation: gradient 10s ease infinite;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      margin: 20px;
+      font-size: 2.5em;
+      text-shadow: 0 0 20px pink;
+    }
+
+    /* Collage Grid */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+      animation: glow 3s infinite alternate;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px pink;
+    }
+
+    .caption {
+      margin-top: 8px;
+      font-style: italic;
+      color: #fff0f5;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 10px pink; }
+      to { box-shadow: 0 0 30px violet; }
+    }
+
+    /* Typing Effect */
+    .typing {
+      font-size: 2em;
+      margin: 40px 20px;
+      white-space: nowrap;
+      border-right: 3px solid white;
+      width: 0;
+      overflow: hidden;
+      animation: typing 5s steps(40, end) forwards, blink 0.8s infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    /* Button */
+    .button {
+      background: #ff69b4;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 20px;
+      box-shadow: 0 0 20px pink;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 40px #ff1493;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>?? A Special Proposal ??</h1>
+
+  <!-- Collage Section -->
+  <div class="gallery">
+    <div>
+      <img src="img1.jpg" alt="Flower 1">
+      <div class="caption">You brighten my days ??</div>
+    </div>
+    <div>
+      <img src="img2.jpg" alt="Flower 2">
+      <div class="caption">My forever flower ??</div>
+    </div>
+    <div>
+      <img src="img3.jpg" alt="Flower 3">
+      <div class="caption">Every moment with you is magic ?</div>
+    </div>
+    <div>
+      <img src="img4.jpg" alt="Flower 4">
+      <div class="caption">You are my sunshine ??</div>
+    </div>
+    <div>
+      <img src="img5.jpg" alt="Flower 5">
+      <div class="caption">Forever in my heart ??</div>
+    </div>
+  </div>
+
+  <!-- Typing Proposal -->
+  <div class="typing">Will you be the love of my life?</div>
+
+  <!-- Button -->
+  <a href="yes.html">
+    <button class="button">YES ??</button>
+  </a>
+
+</body>
+</html>
